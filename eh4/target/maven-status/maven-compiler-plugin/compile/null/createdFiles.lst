@@ -1,0 +1,9 @@
+org\arcus\model\OAuthStatusUpdate.class
+org\arcus\model\OAuthSession.class
+org\arcus\model\OAuthStatusUpdate$Status.class
+org\arcus\service\OAuthService$OAuthException.class
+org\arcus\websocket\OAuthWebSocketHandler.class
+org\arcus\resource\LoginResource.class
+org\arcus\util\CryptoUtil.class
+org\arcus\service\OAuthService.class
+org\arcus\util\QrCodeGenerator.class
